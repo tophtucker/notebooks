@@ -21,6 +21,6 @@
   },
   "homepage": "https://github.com/tophtucker/notebooks#readme",
   "dependencies": {
-    "@observablehq/notebook-kit": "^1.0.1"
+    "@observablehq/notebook-kit": "^1.4.1"
   }
 }

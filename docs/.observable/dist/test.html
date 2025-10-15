@@ -1436,50 +1436,19 @@ p .plot-d6a7b5 {
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
     </style>
-  <meta name="generator" content="Observable Notebook Kit v1.0.1" /><title>Open sign</title>  <script type="module" crossorigin src="./assets/Open sign-IMJ1BFpt.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/define-BW8gZLxC.js">
+  <meta name="generator" content="Observable Notebook Kit v1.0.1" /><title>Test notebook</title>  <script type="module" crossorigin src="./assets/test-BccarMjX.js"></script>
 </head>
   <body>
-    <main><div id="cell-1" class="observablehq observablehq--cell"><div><h1>Open sign</h1>
-</div></div><div id="cell-4" class="observablehq observablehq--cell"></div><pre data-language="js"><code class="language-js"><span class="tok-keyword">const</span> <span class="tok-definition">sign</span> = <span class="tok-variable">htl</span>.<span class="tok-definition">html</span><span class="tok-string">`&lt;div class="open"&gt;</span>
-<span class="tok-string">    &lt;svg width="30" height="15"&gt;</span>
-<span class="tok-string">        &lt;path d="M 16 0 30 15" stroke="black"&gt;&lt;/path&gt;</span>
-<span class="tok-string">        &lt;path d="M 14 0 0 15" stroke="black"&gt;&lt;/path&gt;</span>
-<span class="tok-string">    &lt;/svg&gt;</span>
-<span class="tok-string">    &lt;div&gt;OPEN&lt;/div&gt;</span>
-<span class="tok-string">&lt;/div&gt;</span>
-<span class="tok-string">&lt;style&gt;</span>
-<span class="tok-string">	@keyframes swing {</span>
-<span class="tok-string">		0% {</span>
-<span class="tok-string">			transform: rotate(-10deg);</span>
-<span class="tok-string">		}</span>
-<span class="tok-string">		100% {</span>
-<span class="tok-string">			transform: rotate(10deg);</span>
-<span class="tok-string">		}</span>
-<span class="tok-string">	}</span>
-
-<span class="tok-string">	.open {</span>
-<span class="tok-string">		/* position: absolute; */</span>
-<span class="tok-string">		display: flex;</span>
-<span class="tok-string">		flex-direction: column;</span>
-<span class="tok-string">		align-items: center;</span>
-<span class="tok-string">		top: 73%;</span>
-<span class="tok-string">		left: 45%;</span>
-<span class="tok-string">		font-family: 'watkins';</span>
-<span class="tok-string">		font-size: 12px;</span>
-<span class="tok-string">		animation: swing 2s ease-in-out infinite alternate;</span>
-<span class="tok-string">		transform-origin: top center;</span>
-<span class="tok-string">	}</span>
-<span class="tok-string">	.open &gt; svg {</span>
-<span class="tok-string">		display: block;</span>
-<span class="tok-string">	}</span>
-<span class="tok-string">	.open &gt; div {</span>
-<span class="tok-string">		border: 1px solid black;</span>
-<span class="tok-string">		padding: 4px 4px 2px 4px;</span>
-<span class="tok-string">		border-radius: 4px;</span>
-<span class="tok-string">	}</span>
-<span class="tok-string">&lt;/style&gt;`</span>;
-<span class="tok-variable">display</span>(<span class="tok-variable">sign</span>);</code></pre></main>
+    <main><div id="cell-1" class="observablehq observablehq--cell"><div><h1>Test notebook</h1>
+<p>Testing notes</p>
+<ul>
+<li>I want a concept like an Obsidian “vault”, a folder with some shared state and context (e.g. database connections) and navigation among the notebooks in that vault. And it would presumably get uploaded together.</li>
+<li>ts as default cell mode feels doubly wrong: (1) I don’t think it’s the first choice for the quick explanatory things for which people are reaching for notebooks; (2) it doesn’t really work, so it feels weird in here.</li>
+<li>I opened a non-Observable .html file and overwrote / corrupted it accidentally. Would be nice if it had some better handling there. Should it just reject it? Or, like, you could have to pick a container for the notebook in the html, like the html acts as a template?</li>
+</ul>
+</div></div><div id="cell-2" class="observablehq observablehq--cell"></div><pre data-language="js"><code class="language-js"><span class="tok-variable">now</span></code></pre><div id="cell-3" class="observablehq observablehq--cell"></div><pre data-language="js"><code class="language-js"><span class="tok-keyword">const</span> <span class="tok-definition">thingy</span> = []
+<span class="tok-variable">thingy</span>.<span class="tok-definition">push</span>(<span class="tok-string">"toph"</span>)
+<span class="tok-variable">display</span>(<span class="tok-variable">thingy</span>)</code></pre><div id="cell-4" class="observablehq observablehq--cell"></div><pre data-language="js"><code class="language-js"><span class="tok-variable">Plot</span>.<span class="tok-definition">dot</span>(<span class="tok-variable">olympians</span>, {<span class="tok-definition">x</span>: <span class="tok-string">"height"</span>, <span class="tok-definition">y</span>: <span class="tok-string">"weight"</span>, <span class="tok-definition">stroke</span>: <span class="tok-string">"sex"</span>, <span class="tok-definition">opacity</span>: <span class="tok-literal">0.2</span>}).<span class="tok-definition">plot</span>()</code></pre></main>
   
 
 <style type="text/css">:root {

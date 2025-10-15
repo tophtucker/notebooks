@@ -1,0 +1,23 @@
+<!doctype html>
+<notebook theme="air">
+  <title>Test notebook</title>
+  <script id="1" type="text/markdown">
+    # Test notebook
+
+    Testing notes
+    - I want a concept like an Obsidian “vault”, a folder with some shared state and context (e.g. database connections) and navigation among the notebooks in that vault. And it would presumably get uploaded together.
+    - ts as default cell mode feels doubly wrong: (1) I don’t think it’s the first choice for the quick explanatory things for which people are reaching for notebooks; (2) it doesn’t really work, so it feels weird in here.
+    - I opened a non-Observable .html file and overwrote / corrupted it accidentally. Would be nice if it had some better handling there. Should it just reject it? Or, like, you could have to pick a container for the notebook in the html, like the html acts as a template?
+  </script>
+  <script id="2" type="text/x-typescript" pinned="">
+    now
+  </script>
+  <script id="3" type="text/x-typescript" pinned="">
+    const thingy = []
+    thingy.push("toph")
+    display(thingy)
+  </script>
+  <script id="4" type="text/x-typescript" pinned="">
+    Plot.dot(olympians, {x: "height", y: "weight", stroke: "sex", opacity: 0.2}).plot()
+  </script>
+</notebook>
